@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-22T11:27:43.804Z",
+  "updatedAt": "2026-12-22T18:06:27.822Z",
   "incidents": [
+    {
+      "severity": "SEV2 degraded",
+      "status": "resolved",
+      "security": true,
+      "startedAt": "2026-12-22T12:23:48.000Z",
+      "resolvedAt": "2026-12-22T12:28:32.000Z",
+      "summary": "Investigating a service issue"
+    },
     {
       "severity": "SEV3 minor",
       "status": "resolved",
